@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model Demonstration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>CSS Box Model Showcase</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero-section">
+            <h2>Understanding the CSS Box Model</h2>
+            <p>Every element in web design is a rectangular box with content, padding, border, and margin.</p>
+        </section>
+
+        <section class="content-section">
+            <article class="card">
+                <h3>Content Box</h3>
+                <p>This is the actual content of the box where text and images appear.</p>
+                <div class="content-demo">Content Area</div>
+            </article>
+
+            <article class="card">
+                <h3>Padding Box</h3>
+                <p>Padding creates space inside the element, around the content.</p>
+                <div class="padding-demo">Content with Padding</div>
+            </article>
+
+            <article class="card">
+                <h3>Border Box</h3>
+                <p>Border surrounds the padding and content with a visible line.</p>
+                <div class="border-demo">Content with Border</div>
+            </article>
+
+            <article class="card">
+                <h3>Margin Box</h3>
+                <p>Margin creates space outside the element, between other elements.</p>
+                <div class="margin-demo">Content with Margin</div>
+            </article>
+        </section>
+
+        <section class="box-model-demo">
+            <h2>Complete Box Model Example</h2>
+            <div class="box-model-container">
+                <div class="margin-box">
+                    Margin
+                    <div class="border-box">
+                        Border
+                        <div class="padding-box">
+                            Padding
+                            <div class="content-box">
+                                Content
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2024 CSS Box Model Demonstration. All rights reserved.</p>
+    </footer>
+</body>
+</html>
